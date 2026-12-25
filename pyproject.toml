@@ -1,0 +1,10 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "physics"
+version = "0.1.0"
+description = "A Python library for physics calculations"
+requires - ">=3.9"
+license = "MIT"
